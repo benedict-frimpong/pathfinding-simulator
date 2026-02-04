@@ -249,7 +249,6 @@ npm run build
 
 **Course Topic:** Algorithms / Data Structures  
 **Project Type:** Pathfinding Algorithm Simulator  
-**Contribution:** 15% of final grade
 
 This project emphasizes **visual learning**, **algorithm analysis**, and **comparative evaluation**.
 
